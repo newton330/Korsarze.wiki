@@ -1,1 +1,1 @@
-Przyklad
+![ Korsarze/Korsarze.png ]( Korsarze/Korsarze.png )
