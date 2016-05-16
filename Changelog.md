@@ -1,5 +1,9 @@
+## V 0.2
+17.05.16
+* Dodanie wyszukiwania bluetooth, prostego algorytmu gry, logowania użytkownika.
+
 ## V 0.1
-03.04.16
+04.04.16
 * Stworzenie menu, poszczególnych layout-ów 
 
 
