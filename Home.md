@@ -30,6 +30,8 @@ GridView
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/toast.png)
 
+Statki można ustawić dowolnie zgodnie z ustaleniami pomiędzy graczami.
+
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/grarozstawiona.png)
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/Bitwa.png)
