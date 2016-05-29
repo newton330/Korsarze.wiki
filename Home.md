@@ -2,4 +2,4 @@
 ## Nazwa aplikacji: Korsarze
 
 Screeny z gry!
-* []( https://github.com/newton330/Korsarze/blob/master1/Korsarze/main.png)
+* []( https://github.com/newton330/Korsarze/blob/master1/main.png)
