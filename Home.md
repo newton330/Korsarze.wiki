@@ -23,6 +23,7 @@
 
 Plansza może się zlewać na mniejszych ekranach mimo ustawionych marginesów między elementami 
 GridView
+
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/gra.png)
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/gratoast.png)
