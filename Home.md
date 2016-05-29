@@ -22,7 +22,7 @@ Screeny z gry!
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/gra.png)
 
-![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/toast1.png)
+
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/gratoast.png)
 
