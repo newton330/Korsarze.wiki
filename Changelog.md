@@ -1,3 +1,7 @@
+## V 0.3
+26.05.16
+*Udoskonalenie algorytmu gry i statystyk, testy połączenia telefonu i komputera.
+
 ## V 0.2
 17.05.16
 * Dodanie wyszukiwania bluetooth, prostego algorytmu gry, logowania użytkownika.
