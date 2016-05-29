@@ -1,7 +1,8 @@
 # Wiki projektu zaliczeniowego z Pumo 2016 
 ## Nazwa aplikacji: Korsarze
 
-Screeny z gry!
+**Screeny z gry!**
+
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/main.png)
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/settings.png)
@@ -20,9 +21,9 @@ Screeny z gry!
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/blwl.png)
 
+Plansza może się zlewać na mniejszych ekranach mimo ustawionych marginesów między elementami 
+GridView
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/gra.png)
-
-
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/gratoast.png)
 
