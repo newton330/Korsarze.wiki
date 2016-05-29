@@ -12,6 +12,10 @@ Screeny z gry!
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/mainzlogin.png)
 
+![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/oautorach.png)
+
+![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/oautorachtoast.png)
+
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/bl.png)
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/blwl.png)
